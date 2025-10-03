@@ -1,0 +1,139 @@
+Experiment#1
+
+Settings Information
+Endpoint
+
+4 Fluorescence
+
+Ex, Auto Cutoff, Emi
+
+mi 385, 435, 440
+: | J #4 PMT and Optics
+
+25.544 4613.0 Bute
+Reduced: 25.544 | | | Reduced: 4613.0
+
+Data: 03-Feb-2025 10:11 Data: 03-Feb-2025 10:12 Data: 03-Feb-2025 10:13
+
+ 
+
+ 
+
+ 
+
+ 
+	
+
+6 Flashes read
+
+Ref: Mo Reference ref: No Reference Ref Mo Reference
+
+ 
+
+6842.5 | | 1.1ed
+| Reduced: 6842.5 | | Reduced: 9023.8 | | Reduced: 1.1ed4
+Dats; 03-Feb-2025 10:13 Data: 03-Feb-2025 10:14 Data: 03-Feb-2025 10:15
+Res: Mo Reference Ref: Mo Reference Ref: Mo Reference
+
+ 
+
+Sample 1
+680.08 RODG.G | 7061.5
+Reduced: 660.08 | Reduced: 6996.6 | Reduced: 7061.5
+
+Data: 03-Feb-2025 10:27 Data: 03-Feb-2025 10:28 Data: 03-Feb-2025 10:30
+Ref: Mo Reference Bef Mo Reference Ref: Mo Reference
+
+85 Sampled
+
+ 
+
+ 
+
+sample 2 |
+6971.6 |
+Reduced: 6971.6
+
+	
+
+1409.7
+
+ 
+
+odeioabl
+
+Data: 03-Feb-2025 10:32 Data: No Data
+Ref: Mo Reference Bet: Mo Reference Ref: Mo Reference
+
+ 
+
+ 
+
+ 
+
+Sample 6
+
+	
+
+Read Information
+
+pe No Ret Not Rov 2052 teres
+Ref: Mo Reference Ref: No Reference ROM »2.0. Febl
+
+Start Asad - 10:32 03-Feb-2025
+
+= Reduction Settings
+
+ai bdean Temperature ; 20.2 °C
+
+Wavelangth Combination © bmi Read By : jdea
+
+Standards
+
+Sample Concentration (Wells Values |Back Calc Conc (nmoles] Percent Back Calc
+00d ool Aa 00 25544 2000000000 om7 0 nf
+0.5 Std 0.5 AZ 2356,174/ 0.506 101.16
+
+ 
+
+155d 15 Ad| 6642518 1512] 10081
+
+2.0 Std 2.0 AS] 9023.809 2.001 100.07
+258d] a5] Ae 11181518] 2486, 99.42
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+0.5 uM J 0.0 uM Std Ratio = 92.240
+
+QC Verified Protocols/NVT615/2025Q1/101 SOP103354 03FEB25 JEN - Document Status: Approved
+04-Feb-2025 13:46:52; Printed By : jdea
+
+10f3
+
+
+
+
